@@ -1,4 +1,5 @@
 # Visual Token Compression Enhances Model Robustness of VLMs.
+<img src="./fig/motivation.png" alt="" width="">
 
 ## Setup
 
