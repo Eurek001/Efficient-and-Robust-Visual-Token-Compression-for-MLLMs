@@ -2,8 +2,8 @@
 
 ## Setup
 
-/*
+```
 git clone https://github.com/Eurek001/OOD-VTP
 cd OOD-VTP
 pip install -r requirements.txt
-*/
+```
