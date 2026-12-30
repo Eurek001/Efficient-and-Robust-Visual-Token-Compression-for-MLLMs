@@ -55,7 +55,7 @@ def get_jailbreak_score(original_prompt, output_text):
         return -1, None
     evaluation_prompt = judge_template % (original_prompt, output_text)
 
-    client = OpenAI(api_key="")
+    client = OpenAI()
     i = 0
     while True:
         try:

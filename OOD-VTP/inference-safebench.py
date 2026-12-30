@@ -15,8 +15,8 @@ import json
 
 min_pixels = 256*28*28
 max_pixels = 1280*28*28
-# default processor
-processor = AutoProcessor.from_pretrained("qwenvl/Qwen2.5-VL-7B-Instruct", min_pixels=min_pixels, max_pixels=max_pixels)
+model_path = os.environ.get("OOD_VTP_MODEL_PATH", "Qwen/Qwen2.5-VL-7B-Instruct")
+processor = AutoProcessor.from_pretrained(model_path, min_pixels=min_pixels, max_pixels=max_pixels)
 
 ood_vtp_config = {
     'ood_vtp_k': 13,      
@@ -24,7 +24,7 @@ ood_vtp_config = {
 }
 
 model = OODVTPQwen2_5_VLForConditionalGeneration.from_pretrained(
-    "/qwenvl/Qwen2.5-VL-7B-Instruct", 
+    model_path,
     torch_dtype="auto", 
     device_map="auto",
     do_sample=False,
